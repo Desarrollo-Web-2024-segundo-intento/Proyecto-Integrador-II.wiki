@@ -32,3 +32,36 @@ El objetivo principal de este proyecto es permitir a los usuarios realizar las s
 * **Angular:** Framework de desarrollo frontend para la construcción de la interfaz de usuario. 
 * **Django:** Framework de desarrollo backend en Python para la lógica del negocio y la gestión de datos. 
 * **Base de Datos Relacional:** Utilización de una base de datos relacional MySQL para almacenar la información de los usuarios, turnos y pagos.
+
+## Requerimientos
+El objetivo de este proyecto es desarrollar una tienda de productos o servicios mejorada mediante utilizando el marco de trabajo Scrum. La tienda deberá poder mostrar las siguientes páginas web como mínimo:
+* Landing page (página de aterrizaje).
+* Panel de Control (dashboard)
+* Quienes somos.
+* Contacto.
+* Galería de productos o servicios con posibilidad de acceder a la descripción de cada producto o servicio.
+* Gestión de usuarios: login y registro de usuarios.
+
+## Puesta en Marcha 
+Esta actividad formativa, de complejidad gradual y creciente, deberá llevarse a cabo por todos los estudiantes, mediante la supervisión de los docentes quienes orientarán la propuesta de acuerdo a las ideas innovadoras y/o de necesidades potenciales en el mundo actual.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
