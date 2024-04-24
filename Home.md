@@ -15,7 +15,7 @@ El objetivo principal de este proyecto es permitir a los usuarios realizar las s
 * **Interfaz de Usuario Intuitiva:** Diseño responsive y amigable para el usuario, permitiendo una fácil navegación y selección de opciones. 
 * **Reserva de Turnos Básica:** Formulario simple para seleccionar la fecha, hora y especialidad médica deseada. 
 * **Gestión de Usuarios:** Registro de usuarios, inicio de sesión y visualización de perfil básico. 
-### Segunda Etapa (TypeScript, Angular, Django) 
+### Segunda Etapa (TypeScript, Angular, Django, Python) 
 * **Interfaz Avanzada:** Desarrollo de una interfaz más dinámica y atractiva utilizando Angular. 
 * **Reserva de Turnos Completa:** Integración con una base de datos para mostrar disponibilidad en tiempo real y permitir la selección de profesionales específicos. 
 * **Pago en Línea:** Integración de pasarelas de pago para procesar transacciones en línea de forma segura. 
