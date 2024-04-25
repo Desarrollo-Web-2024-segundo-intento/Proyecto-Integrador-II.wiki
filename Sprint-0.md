@@ -34,6 +34,8 @@
 
 ## SPRINT DAILY:
 ### REUNION 19/4:
+*Link al documento IEEE830: 
+[IEEE830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)
 *Solucion de problemas de branch.
 *Registro de Issues.
 
