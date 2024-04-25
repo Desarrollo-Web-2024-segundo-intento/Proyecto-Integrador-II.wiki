@@ -32,6 +32,7 @@
 * Se creo un nuevo repositorio.
 * Dividimos tareas para realizar todo el codigo base.
 
+## SPRINT DAILY:
 ### REUNION 19/4:
 *Solucion de problemas de branch.
 *Registro de Issues.
