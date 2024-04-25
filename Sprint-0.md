@@ -32,14 +32,14 @@
 * Se creo un nuevo repositorio.
 * Dividimos tareas para realizar todo el codigo base.
 
-## REUNION 19/4:
+### REUNION 19/4:
 *Solucion de problemas de branch.
 *Registro de Issues.
 
-## REUNION 23/4:
+### REUNION 23/4:
 *Se confecciona UML y DER.
 *Creacion de Base de Datos. URL ispcserver1.ddns.net usuario: desarrollo_web_2024 password: web_2024 puerto: 3306
 
-## REUNION 24/4:
+### REUNION 24/4:
 *Realizacion de Tablero Kanban.
 *Se registro Historia de Usuario.
