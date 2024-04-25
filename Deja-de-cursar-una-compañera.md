@@ -1,0 +1,1 @@
+Guadalupe Padin Rojas abandonó la carrera. Somos 7 integrantes
