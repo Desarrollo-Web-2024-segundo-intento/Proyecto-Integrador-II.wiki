@@ -57,12 +57,21 @@
 ## SPRINT RETROSPECTIVE:
 
 *Somos un grupo de recursantes la cual creamos un proyecto nuevo con bajas de compañeros antes de la entrega del sprint 0.
+
 *Durante nuestra primer Sprint Retrospective, reflexionamos sobre nuestro sprint de desarrollo en el proyecto de reserva de turnos médicos. 
+
 *En cuanto a la entrega, Celebramos los logros alcanzados, cumpliendo con los requisitos solicitados. 
+
 *Identificamos áreas de mejora, incluyendo la necesidad de una mejor comunicación entre el equipo.
+
 *Revisamos la distribución de tareas y responsabilidades dentro del equipo para garantizar un equilibrio adecuado de la carga de trabajo.
+
 *Exploramos formas de fomentar un ambiente de trabajo más colaborativo y de apoyo entre todos los miembros del equipo.
+
 *Charlamos de los obstáculos que enfrentamos, como la complejidad técnica al integrar sistemas externos buscando mayor conocimiento y planificación a futuro.
+
 *Reconocimos la importancia de mantener un enfoque centrado en el usuario, asegurándonos de que nuestras soluciones satisfagan los requisitos específicos. 
+
 *Establecimos acciones concretas para abordar estas áreas de mejora, como la realización de reuniones de sincronización más frecuentes y mejoras en la organización de trabajo. 
+
 *Nos comprometimos a trabajar en equipo para superar los desafíos futuros y seguir entregando un producto de alta calidad.
