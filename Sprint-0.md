@@ -54,7 +54,7 @@
 *Se distribuyeron ultimas tareas antes del cierre del sprint
 
 
-##Sprint Retrospective 
+## SPRINT RETROSPECTIVE:
 
 Somos un grupo de recursantes la cual creamos un proyecto nuevo con bajas de compañeros antes de la entrega del sprint 0.
 Durante nuestra primer Sprint Retrospective, reflexionamos sobre nuestro sprint de desarrollo en el proyecto de reserva de turnos médicos. 
