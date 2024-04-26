@@ -47,3 +47,8 @@
 ### REUNION 24/4:
 *Realizacion de Tablero Kanban.
 *Se registro Historia de Usuario.
+
+### REUNION 25/4:
+*se incorporo al github un compañero nuevo.
+*Se completaron Historia de Usuario.
+*Se distribuyeron ultimas tareas antes del cierre del sprint
