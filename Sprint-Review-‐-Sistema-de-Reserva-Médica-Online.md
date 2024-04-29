@@ -24,7 +24,7 @@ Durante la reunión de revisión del sprint, se realizaron demostraciones de las
 
 2.	Demostración de la Gestión de Usuarios: Se presentó el sistema de gestión de usuarios, mostrando el proceso de registro, inicio de sesión y gestión de cuentas de manera segura y eficiente. Se destacaron las funciones de seguridad y personalización disponibles para los usuarios registrados.
 
-** Feedback y Próximos Pasos**
+**Feedback y Próximos Pasos**
 
 Durante la revisión del sprint, se recibió feedback positivo sobre la organización del equipo y las metas alcanzadas, y se identificaron áreas adicionales de mejora. Los próximos pasos incluyen:
 
