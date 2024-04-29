@@ -1,4 +1,4 @@
-**** Introducción****
+**Introducción**
 
 Durante este sprint, nuestro equipo se centró en avanzar en la implementación de funcionalidades clave y abordar los problemas identificados. El objetivo principal era mejorar la experiencia del usuario y avanzar hacia los objetivos establecidos para el proyecto de manera eficiente y efectiva. 
 En este sprint, nos enfocamos en cumplir con los requisitos mínimos del proyecto, que incluyen la implementación de páginas esenciales como: Landing page, panel de control, secciones de "Quiénes somos" y "Contacto", así como la galería de productos o servicios con descripciones detalladas y la funcionalidad de gestión de usuarios. 
@@ -16,7 +16,8 @@ Durante este sprint, hemos alcanzado importantes avances en el desarrollo del pr
 6.	Gestión de usuarios: inicio de sesión y registro: Desarrollamos un sistema completo que permite a los usuarios registrarse, iniciar sesión y gestionar sus cuentas de manera segura y conveniente. Esto garantiza que los usuarios puedan acceder a funcionalidades exclusivas y realizar compras de manera eficiente.
 7.	Puesta en Marcha: Finalizamos la integración de todas estas funcionalidades y realizamos pruebas exhaustivas para garantizar la estabilidad y el rendimiento del sistema antes de su lanzamiento. Estamos listos para poner en marcha nuestra tienda en línea y ofrecer una experiencia excepcional a nuestros clientes.
 
-** Demostraciones**
+**Demostraciones**
+
 Durante la reunión de revisión del sprint, se realizaron demostraciones de las siguientes características implementadas:
 
 1.	Demostración del Panel de Control: Se exhibió el panel de control completo, mostrando las diversas herramientas y estadísticas disponibles para administrar la tienda. Se destacaron las funciones de gestión de productos, pedidos, usuarios y otras métricas clave para facilitar la toma de decisiones informadas por parte de los administradores.
@@ -27,12 +28,12 @@ Durante la reunión de revisión del sprint, se realizaron demostraciones de las
 
 Durante la revisión del sprint, se recibió feedback positivo sobre la organización del equipo y las metas alcanzadas, y se identificaron áreas adicionales de mejora. Los próximos pasos incluyen:
 
-** Próximos Pasos:**
+ **Próximos Pasos:**
 1.	Optimización de la Conexión Frontend-Backend: Nuestro próximo paso será mejorar la comunicación entre el frontend y el backend, garantizando una integración robusta y eficiente. 
 
 2.	Optimización de los puntos fuertes del equipo: Nos dedicaremos a identificar y aprovechar al máximo los puntos fuertes de cada integrante del equipo. Esto implicará asignar tareas de acuerdo a las habilidades y experiencia de cada miembro, fomentando así un ambiente de colaboración y eficiencia.
 
 3.	Organización y preparación para el próximo sprint: Nos organizaremos para el próximo sprint, revisando el trabajo realizado en este sprint y estableciendo metas claras y alcanzables para el siguiente. Además, nos aseguraremos de estar preparados para abordar cualquier desafío que pueda surgir, ya sea técnico o de gestión de proyectos.
 
-** Conclusiones**
+ **Conclusiones**
 En general, el sprint fue exitoso en términos de lograr los objetivos establecidos y mejorar la calidad general del producto. El equipo está motivado y comprometido a seguir avanzando hacia la finalización del proyecto.
