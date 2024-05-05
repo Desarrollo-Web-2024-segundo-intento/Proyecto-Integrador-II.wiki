@@ -1,9 +1,20 @@
 # SPRINT 0:
-## Ingreso de compañero:
+**Ingreso de compañero:**  
+Alumno: Matias Sorrentino
+[Usuario de Github](https://github.com/matiassorrentino)
+[Mail](sorrentino.matias@hotmail.com)
 
-##Salida de compañero:
+**Salida de compañero:**  
+Alumno: 
+Guadalupe Padin Rojas [Usuario de Github](https://github.com/gprnomade)
+[Mail](guadapadinrojas@gmail.com)
+
 
 # SPRINT 1:
-## Ingreso de compañero:
 
-##Salida de compañero:
+**Salida de compañeros:**  
+Alumnos:  
+Juan Manuel Zalazar [Usuario de Github](https://github.com/juanmzalazar)
+[Mail](juanmzalazar@gmail.com)  
+Vanessa Veizaga [Usuario de Github](https://github.com/VanessaVeizaga)
+[Mail](vanessaveizaga@gmail.com)
