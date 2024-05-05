@@ -47,3 +47,11 @@
 * Logra llevar actualizado el kanban del proyecto.
 * Logra documentar las ceremonias de planning, review y retrospective.
 * Logra mantener actualizado el documento de proyecto [IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing).
+
+## PLANNING
+
+## DAILIES
+
+## RESTROSPECTIVE
+
+## REVIEW
