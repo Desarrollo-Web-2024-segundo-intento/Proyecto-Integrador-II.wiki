@@ -1,8 +1,7 @@
+# ACTIVIDADES A REALIZAR
 
-Fecha de cierre:  13/05/2024
-
-# Frontend 
-## IMPLEMENTACIÓN FRONTEND
+## Frontend 
+**IMPLEMENTACIÓN FRONTEND**
 * Crear una aplicación SPA en base al frontend estático o maqueta completado en el módulo FullStack. 
 * La tienda deberá implementar mediante componentes lo referente a:
 * Landing page (página de aterrizaje)
@@ -15,15 +14,16 @@ Fecha de cierre:  13/05/2024
 * (opcional) Proveer a los templates o vistas datos mediante el enlace de datos (data binding)
 * (opcional) Proveer a los componentes datos  mediante servicios. 
 
-# Backend: 
-## IMPLEMENTACIÓN BACKEND
+## Backend: 
+**IMPLEMENTACIÓN BACKEND**
 * Revisar la base de datos previa o el modelo de datos nuevo a utilizar incorporando nuevas tablas si son necesarias para el funcionamiento del módulo e-commerce.
 * Adjuntar el modelo conceptual y lógico de la base de datos correspondiente en el repositorio.
 * Crear los modelos a partir de código, usando la herramienta de Django para ello.
 * Crear un superusuario para poder realizar un CRUD utilizando la herramienta Admin de Django.
 * Rúbricas de valoración Sprint 1
 
-# En relación al Frontend:
+## VALORACION
+**En relación al Frontend:**
 * Logra crear una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack.
 * Logra crear componentes para las distintas vistas del formulario.  
 * Logra crear el sistema de rutas para permitir la navegación.
@@ -31,7 +31,7 @@ Fecha de cierre:  13/05/2024
 * (opcional) Logra implementar el enlace de datos (data binding) entre los componentes (*.component.ts) y los templates (*.component.html)
 * (opcional) Logra implementar servicios que provean de datos a los componentes.
 
-# En relación al Backend:
+**En relación al Backend:**
 * Logra actualizar el modelo conceptual (DER) y el modelo lógico de datos a utilizar.
 * Logra crear  los modelos de datos usando Python y  Django.
 * Logra vincular los modelos al Admin de Django, para poder realizar un CRUD.
@@ -39,7 +39,7 @@ Fecha de cierre:  13/05/2024
 * Logra configurar la conexión al motor de base de datos a usar.
 * Logra informar las credenciales de acceso del superusuario.
 
-# En relación a la Gestión de Proyecto:
+**En relación a la Gestión de Proyecto:**
 * Logra definir issues a partir de las historias de usuario o bien de las tareas correspondientes al sprint 1.
 * Logra definir un esquema de branching. 
 * Logra crear el milestone correspondiente al sprint.
