@@ -34,24 +34,24 @@
 
 ## SPRINT DAILY:
 ### REUNION de Equipo del 19/4:
-*Link al documento: 
-[IEEE830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)
+_*Link al documento: _
+_[IEEE830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)_
 
-*Solucion de problemas de branch.
-*Registro de Issues.
+_*Solucion de problemas de branch._
+_*Registro de Issues._
 
 ### Reunion del Equipo 23/4:
 _*Se confecciona UML y DER._
 _*Creacion de Base de Datos. URL ispcserver1.ddns.net usuario: desarrollo_web_2024 password: web_2024 puerto: 3306_
 
 ### Reunion del Equipo 24/4:
-*Realizacion de Tablero Kanban.
-*Se registro Historia de Usuario.
+_*Realizacion de Tablero Kanban._
+_*Se registro Historia de Usuario._
 
 ### Reunion del Equipo 25/4:
-*se incorporo al github un compañero nuevo.
-*Se completaron Historia de Usuario.
-*Se distribuyeron ultimas tareas antes del cierre del sprint
+_*se incorporo al github un compañero nuevo._
+_*Se completaron Historia de Usuario._
+_*Se distribuyeron ultimas tareas antes del cierre del sprint_
 
 
 ## SPRINT RETROSPECTIVE:
