@@ -7,7 +7,7 @@ Alumno: Matias Sorrentino
 **Salida de compañero:**  
 Alumno: 
 Guadalupe Padin Rojas [Usuario de Github](https://github.com/gprnomade)
-[Mail](guadapadinrojas@gmail.com)
+[Mail](guadapadinrojas@gmail.com) --> ABADONÓ LA CARRERA  
 
 
 # SPRINT 1:
@@ -15,6 +15,6 @@ Guadalupe Padin Rojas [Usuario de Github](https://github.com/gprnomade)
 **Salida de compañeros:**  
 Alumnos:  
 Juan Manuel Zalazar [Usuario de Github](https://github.com/juanmzalazar)
-[Mail](juanmzalazar@gmail.com)  
+[Mail](juanmzalazar@gmail.com) --> ABADONÓ LA CARRERA    
 Vanessa Veizaga [Usuario de Github](https://github.com/VanessaVeizaga)
-[Mail](vanessaveizaga@gmail.com)
+[Mail](vanessaveizaga@gmail.com) --> ABADONÓ LA CARRERA  
