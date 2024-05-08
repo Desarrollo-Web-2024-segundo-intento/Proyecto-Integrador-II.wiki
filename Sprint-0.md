@@ -33,22 +33,22 @@
 * Dividimos tareas para realizar todo el codigo base.
 
 ## SPRINT DAILY:
-### REUNION 19/4:
+### REUNION de Equipo del 19/4:
 *Link al documento: 
 [IEEE830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)
 
 *Solucion de problemas de branch.
 *Registro de Issues.
 
-### REUNION 23/4:
+### REUNION del Equipo 23/4:
 *Se confecciona UML y DER.
 *Creacion de Base de Datos. URL ispcserver1.ddns.net usuario: desarrollo_web_2024 password: web_2024 puerto: 3306
 
-### REUNION 24/4:
+### REUNION del Equipo 24/4:
 *Realizacion de Tablero Kanban.
 *Se registro Historia de Usuario.
 
-### REUNION 25/4:
+### REUNION del Equipo 25/4:
 *se incorporo al github un compañero nuevo.
 *Se completaron Historia de Usuario.
 *Se distribuyeron ultimas tareas antes del cierre del sprint
