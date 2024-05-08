@@ -6,7 +6,7 @@ El **Sistema de Reserva Médica Online** es una plataforma web diseñada para fa
  **Scrum Master:**
 * Antich Monica.
 
-** Developer Team:**
+**Developer Team:**
 * Storello Brenda.
 * Matías Sorrentino.
 * Castillo Luis Alejo.
