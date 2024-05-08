@@ -3,10 +3,10 @@
 El **Sistema de Reserva Médica Online** es una plataforma web diseñada para facilitar a los usuarios/pacientes la gestión de sus turnos médicos de manera eficiente y conveniente. Este proyecto se desarrolla en dos etapas, utilizando diferentes tecnologías para mejorar la experiencia del usuario y optimizar la funcionalidad del sistema.
 
 ## Miembros del equipo:
- Scrum Master:
+ **Scrum Master:**
 * Antich Monica.
 
- Developer Team:
+** Developer Team:**
 * Storello Brenda.
 * Matías Sorrentino.
 * Castillo Luis Alejo.
