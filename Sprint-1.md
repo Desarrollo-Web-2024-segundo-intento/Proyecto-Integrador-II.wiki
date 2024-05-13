@@ -1,7 +1,7 @@
 ## Reuniones de Equipo:
 
 ### Reunion 31/4:
-Integrantes:  **Jesica, Monica y Patricia.**
+Integrantes:  Jesica, Monica y Patricia.
 
 1. Jesica: 
   * Que hizo:
@@ -78,27 +78,27 @@ Integrantes: Jesica, Patricia, Alejo, Matias, Monica.
 Jesica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Patricia:
   * Que hizo: 
   * Qué hago hoy: Se trabaja sobre el modelo profesionales.
-  *Impedimento/obstaculo: como es una foreign key debo esperar a que la compañera suba la primary key para verlo funcionar.
+  * Impedimento/obstaculo: como es una foreign key debo esperar a que la compañera suba la primary key para verlo funcionar.
 
 Alejo:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Matias:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Monica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 
 ### Reunion 12/5:
@@ -108,22 +108,22 @@ Integrantes: Patricia, Alejo, Matias, Monica.
 Patricia:
   * Que hizo: resolucion de temas de Projects.
   * Qué hago hoy: Termino todas las tareas inconclusas. 
-  *Impedimento/obstaculo: falta de funcionamiento de un boton en el componente 'especial-medicas'
+  * Impedimento/obstaculo: falta de funcionamiento de un boton en el componente 'especial-medicas'
 
 Alejo:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Matias:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Monica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 
 
