@@ -1,12 +1,15 @@
+## PLANNING
+**2/05/2024**  
+
 ## Reuniones de Equipo:
 
-### Reunion 31/4:
+### Reunion 30/4:
 Integrantes:  Jesica, Monica y Patricia.
 
 1. Jesica: 
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: unificación y reordenamiento de espacios en la wiki(Sprint 0): la review estaba como una página aparte.
+  * Qué hago hoy: aprendizaje de Angular.
+  * Impedimento/obstaculo: -
 
 2. Monica:
   * Que hizo:
@@ -31,9 +34,9 @@ Matias:
   * Impedimento/obstaculo: Errores en el compilar al correr Angular.
 
 Jesica:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: practicas en angular, instalacion de python, nodejs y Angular.
+  * Qué hago hoy: empiezo con el estudio de TypeScript
+  * Impedimento/obstaculo: -
 
 Monica:
   * Que hizo:
@@ -51,9 +54,9 @@ Patricia:
 Integrantes: Jesica, Patricia, Monica y Alejo.
 
 Jesica:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: instalacion de django,creacion de rama develop, modificacion de UML y DER.
+  * Qué hago hoy: creo componente asignado en Angular con su respectivo routing.
+  * Impedimento/obstaculo: tenia instalado una version distinta a mis compañeros y tengo que cambiar a 3.8.
 
 Patricia:
   * Que hizo: agrego issues, cerre issues, se finalizo el trabajo comenzado.
@@ -76,9 +79,9 @@ Alejo:
 Integrantes: Jesica, Patricia, Alejo, Matias, Monica.
 
 Jesica:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: creacion de entorno virtual, estudio de django y base de datos.
+  * Qué hago hoy: practica de conexion de base de datos remota y creacion de modelos.
+  * Impedimento/obstaculo: surgen dudas de como dividir el trabajo con respecto a base de datos.
 
 Patricia:
   * Que hizo: 
@@ -126,23 +129,7 @@ Monica:
   * Impedimento/obstaculo:
 
 
-
-
-## PLANNING
-**2/05/2024**
-
-
-## REUNIONES 
-**5/05/2024**
-* Análisis de que actividades se hacen con las distintas tecnologias a usar (Angular, TypeScript,Python, Django y Nodejs)
-
-**7/05/2024**
-* Revisión de actividades faltantes/por hacer
-* Division de tareas  
-
-**8/05/2024**  
-* Subir el proyecto en Angular al repositorio
+## REVIEW
 
 ## RESTROSPECTIVE
 
-## REVIEW
