@@ -135,6 +135,10 @@ Monica:
   * Impedimento/obstaculo:
 
 
+Conclucion:
+El equipo ha realizado progresos significativos durante el Sprint 0 y 1, demostrando una sólida colaboración, compromiso y capacidad para superar obstáculos. Con un enfoque claro en las áreas de mejora identificadas y un plan de acción definido, el equipo está bien posicionado para continuar avanzando y alcanzar los objetivos del proyecto en los próximos sprints.
+
+
 ## REVIEW
 
 ## RESTROSPECTIVE
