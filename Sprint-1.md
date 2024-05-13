@@ -90,7 +90,7 @@ Jesica:
   * Impedimento/obstaculo: surgen dudas de como dividir el trabajo con respecto a base de datos.
 
 Patricia:
-  * Que hizo: 
+  * Que hizo: Realize el proyecto sugerido de los profesores y material complementario de la compañera.
   * Qué hago hoy: Se trabaja sobre el modelo profesionales.
   * Impedimento/obstaculo: como es una foreign key debo esperar a que la compañera suba la primary key para verlo funcionar.
 
