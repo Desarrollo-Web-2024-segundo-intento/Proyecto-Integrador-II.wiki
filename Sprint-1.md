@@ -1,7 +1,7 @@
 ## Reuniones de Equipo:
 
 ### Reunion 31/4:
-Integrantes:** Jesica, Monica y Patricia.**
+Integrantes:  **Jesica, Monica y Patricia.**
 
 1. Jesica: 
   * Que hizo:
