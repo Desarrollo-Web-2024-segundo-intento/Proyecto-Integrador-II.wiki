@@ -26,9 +26,9 @@ Conclucion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
 Integrantes: Matias, Jesica, Monica, Patricia.
 
 Matias:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: Análisis de las tareas a realizar.
+  * Qué hago hoy: inicio de la creación de los componentes de Angular.
+  * Impedimento/obstaculo: Errores en el compilar al correr Angular.
 
 Jesica:
   * Que hizo:
@@ -92,8 +92,8 @@ Alejo:
 
 Matias:
   * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Qué hago hoy:Creación de componentes en Angular y prueba/resolución de errores.
+  * Impedimento/obstaculo:Lenguaje Angular, analizando la documentación oficial conjuntamente con videos didácticos.
 
 Monica:
   * Que hizo:
@@ -116,9 +116,9 @@ Alejo:
   * Impedimento/obstaculo:
 
 Matias:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: Finalizar tareas encomendadas en cuanto al Backend, y resolución a conflictos de componentes en Angular.
+  * Qué hago hoy: Terminar de elevar al remoto mis responsabilidades en cuanto al proyecto.
+  * Impedimento/obstaculo: Fallas en ruteos de angular.
 
 Monica:
   * Que hizo:
