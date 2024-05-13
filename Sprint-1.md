@@ -1,5 +1,11 @@
 ## PLANNING
 **2/05/2024**  
+* Se charló sobre como visualizamos el avance y faltantes del proyecto ya que decidimos iniciar uno desde cero para tener un mejor entendimiento del código.
+* Se modificó el kanban de projects, teniendo claras y detalladas las historias de usuarios.
+* Se charló sobre la implementación de los story points: que son, como están definidos y como asignarlas.
+* Se dialogó sobre la estimación para cada una de las historias de usuarios que se redactaron y revisaron por el equipo de trabajo.
+* Se establecieron los puntajes de las historias de acuerdo al esfuerzo/complejidad/tiempo que conlleva cada una, todos los integrantes del equipo indicaron cuál era su punto de vista en cuanto al puntaje y de acuerdo a eso se realizó un promedio para definir los story points.
+* Se acordó con el equipo que cada una tomará la tarea que desee, pero resaltando siempre la responsabilidad que cada uno tiene para poder llevar a cabo el sprint en tiempo y forma. En caso de no avanzar se definirá por medio de las reuniones si se delega la tarea o se decide colaborar con otro compañero.
 
 ## Reuniones de Equipo:
 
@@ -35,7 +41,7 @@ Matias:
 
 Jesica:
   * Que hizo: practicas en angular, instalacion de python, nodejs y Angular.
-  * Qué hago hoy: empiezo con el estudio de TypeScript
+  * Qué hago hoy: empiezo con el estudio de TypeScript, creao labels de story points y Milestone de Sprint1.
   * Impedimento/obstaculo: -
 
 Monica:
