@@ -6,7 +6,7 @@ Integrantes:  **Jesica, Monica y Patricia.**
 1. Jesica: 
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 2. Monica:
   * Que hizo:
