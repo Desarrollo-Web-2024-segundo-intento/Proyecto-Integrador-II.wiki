@@ -158,7 +158,9 @@ Se realiza una demostración de las funcionalidades desarrolladas durante el Spr
 * Se revisan los entregables asociados a cada historia de usuario.
 * Se fomenta la discusión sobre los logros, desafíos y áreas de mejora identificadas durante el Sprint.
 
-Conclusiones y Próximos Pasos:
+
+Próximos Pasos:
+
 Se permitio al equipo compartir su progreso y recibir feedback constructivo. Se identificaron áreas de mejora, como la coordinación en el desarrollo de componentes y la resolución de conflictos en Git.
 Se identifican los próximos pasos y las acciones a tomar para abordar áreas de mejora o pendientes.
 Se establecen las expectativas para los Sprints futuros.
