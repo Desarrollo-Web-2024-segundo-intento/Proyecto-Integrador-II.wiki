@@ -21,6 +21,9 @@ El objetivo principal de este proyecto es permitir a los usuarios realizar las s
 * Consultar el historial de turnos y estudios realizados. 
 * Verificar el saldo a pagar o a favor y recibir notificaciones sobre los mismos.
 
+
+## DOCUMENTO IEEE-830
+[Documento ieee-830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)
 ## Funcionalidades 
 ### Primera Etapa (HTML, CSS, JavaScript) 
 * **Interfaz de Usuario Intuitiva:** Diseño responsive y amigable para el usuario, permitiendo una fácil navegación y selección de opciones. 
