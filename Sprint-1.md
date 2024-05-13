@@ -34,22 +34,22 @@ Conclucion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
 
 Integrantes: Matias, Jesica, Monica, Patricia.
 
-Matias:
+1. Matias:
    * Que hizo: Análisis de las tareas a realizar.
    * Qué hago hoy: inicio de la creación de los componentes de Angular.
    * Impedimento/obstaculo: Errores en el compilar al correr Angular.
 
-Jesica:
+2. Jesica:
    * Que hizo: practicas en angular, instalacion de python, nodejs y Angular.
    * Qué hago hoy: empiezo con el estudio de TypeScript, creao labels de story points y Milestone de Sprint1.
    * Impedimento/obstaculo: -
 
-Monica:
+3. Monica:
    * Que hizo: Puse a prueba lo aprendido sobre Django
    * Qué hago hoy: Comparti material a utilizar
    * Impedimento/obstaculo: 
 
-Patricia:
+4. Patricia:
    * Que hizo: Componentes de Angular.
    * Qué hago hoy: Ruteo de Angular.
    * Impedimento/obstaculo:
@@ -59,12 +59,12 @@ Patricia:
 
 Integrantes: Jesica, Patricia, Monica y Alejo.
 
-Jesica:
-   * Que hizo: instalacion de django,creacion de rama develop, modificacion de UML y DER.
+1. Jesica:
+    * Que hizo: instalacion de django,creacion de rama develop, modificacion de UML y DER.
    * Qué hago hoy: creo componente asignado en Angular con su respectivo routing.
    * Impedimento/obstaculo: tenia instalado una version distinta a mis compañeros y tengo que cambiar a 3.8.
 
-Patricia:
+2. Patricia:
    * Que hizo: agrego issues, cerre issues, se finalizo el trabajo comenzado.
    * Qué hago hoy: Agrego componentes especialidades en Servicios.
    * Impedimento/obstaculo: Surgen dudas acerca del pdf de Django.
