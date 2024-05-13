@@ -148,15 +148,15 @@ Participantes: Jesica, Monica, Patricia, Matias, Alejo
 Presentación del Progreso Individual:
 Cada miembro del equipo presento brevemente su trabajo realizado durante el Sprint, basándose en las actualizaciones proporcionadas en las reuniones de equipo.
 Se realiza una demostración de las funcionalidades desarrolladas durante el Sprint incluyendo:
-La unificación y reordenamiento de espacios en la wiki (Jesica).
-Búsqueda de información sobre Api Rest Django (Monica).
-Realización de cambios solicitados en la wiki y desarrollo de componentes en Angular (Patricia).
-Análisis de tareas y desarrollo de componentes en Angular (Matias).
-Desarrollo de clases con Python y Api Rest (Monica).
-Resolución de temas de Projects y desarrollo de tareas inconclusas (Patricia).
-Tareas encomendadas en cuanto al Backend y resolución de conflictos de componentes en Angular (Matias).
-Se revisan los entregables asociados a cada historia de usuario.
-Se fomenta la discusión sobre los logros, desafíos y áreas de mejora identificadas durante el Sprint.
+* La unificación y reordenamiento de espacios en la wiki (Jesica).
+* Búsqueda de información sobre Api Rest Django (Monica).
+* Realización de cambios solicitados en la wiki y desarrollo de componentes en Angular (Patricia).
+* Análisis de tareas y desarrollo de componentes en Angular (Matias).
+* Desarrollo de clases con Python y Api Rest (Monica).
+* Resolución de temas de Projects y desarrollo de tareas inconclusas (Patricia).
+* Tareas encomendadas en cuanto al Backend y resolución de conflictos de componentes en Angular (Matias).
+* Se revisan los entregables asociados a cada historia de usuario.
+* Se fomenta la discusión sobre los logros, desafíos y áreas de mejora identificadas durante el Sprint.
 
 Conclusiones y Próximos Pasos:
 Se permitio al equipo compartir su progreso y recibir feedback constructivo. Se identificaron áreas de mejora, como la coordinación en el desarrollo de componentes y la resolución de conflictos en Git.
