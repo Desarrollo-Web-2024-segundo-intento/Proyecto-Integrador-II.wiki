@@ -53,22 +53,22 @@ Integrantes: Jesica, Patricia, Monica y Alejo.
 Jesica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Patricia:
   * Que hizo: agrego issues, cerre issues, se finalizo el trabajo comenzado.
   * Qué hago hoy: Agrego componentes especialidades en Servicios.
-  *Impedimento/obstaculo: Surgen dudas acerca del pdf de Django.
+  * Impedimento/obstaculo: Surgen dudas acerca del pdf de Django.
 
 Monica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Alejo:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 
 ### Reunion 8/5:
