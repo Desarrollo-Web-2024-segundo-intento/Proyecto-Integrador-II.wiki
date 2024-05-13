@@ -75,9 +75,9 @@ Monica:
   * Impedimento/obstaculo:
 
 Alejo:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo:Instalacion de Angular y nodejs
+  * Qué hago hoy:Configurar pagina acerca de
+  * Impedimento/obstaculo:Dudas sobre como crear los components
 
 
 ### Reunion 8/5:
@@ -95,8 +95,8 @@ Patricia:
   * Impedimento/obstaculo: 
 
 Alejo:
-  * Que hizo:
-  * Qué hago hoy:
+  * Que hizo:Agregar fotos de cada integrante en pagina acerca de
+  * Qué hago hoy:Hacer pagina terminos y condiciones
   * Impedimento/obstaculo:
 
 Matias:
@@ -120,9 +120,9 @@ Patricia:
   * Impedimento/obstaculo: falta de funcionamiento de un boton en el componente 'especial-medicas'
 
 Alejo:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo:Paginas terminos y condiciones
+  * Qué hago hoy:Ruteo de pagina terminos y condiciones
+  * Impedimento/obstaculo:Hacer el ruteo
 
 Matias:
   * Que hizo: Finalizar tareas encomendadas en cuanto al Backend, y resolución a conflictos de componentes en Angular.
