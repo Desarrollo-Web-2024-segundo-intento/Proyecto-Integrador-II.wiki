@@ -24,25 +24,26 @@ Conclucion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
 ### Reunion 2/5:
 
 Integrantes: Matias, Jesica, Monica, Patricia.
+
 Matias:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Jesica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Monica:
   * Que hizo:
   * Qué hago hoy: Comparti material...
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 Patricia:
   * Que hizo: Componentes de Angular.
   * Qué hago hoy: Ruteo de Angular.
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 
 ### Reunion 5/5:
