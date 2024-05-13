@@ -18,8 +18,8 @@ Integrantes:  Jesica, Monica y Patricia.
   * Impedimento/obstaculo: -
 
 2. Monica:
-  * Que hizo:
-  * Qué hago hoy:
+  * Que hizo:Busque informacion sobre Api Rest Django
+  * Qué hago hoy: Tablas a tener en cuenta
   * Impedimento/obstaculo:
 
 3. Patricia: 
@@ -45,9 +45,9 @@ Jesica:
   * Impedimento/obstaculo: -
 
 Monica:
-  * Que hizo:
-  * Qué hago hoy: Comparti material...
-  * Impedimento/obstaculo:
+  * Que hizo: Puse a prueba lo aprendido sobre Django
+  * Qué hago hoy: Comparti material a utilizar
+  * Impedimento/obstaculo: 
 
 Patricia:
   * Que hizo: Componentes de Angular.
@@ -70,8 +70,8 @@ Patricia:
   * Impedimento/obstaculo: Surgen dudas acerca del pdf de Django.
 
 Monica:
-  * Que hizo:
-  * Qué hago hoy:
+  * Que hizo: Conecte la base de datos remota
+  * Qué hago hoy: Explicar al grupo como se realizo
   * Impedimento/obstaculo:
 
 Alejo:
@@ -105,9 +105,9 @@ Matias:
   * Impedimento/obstaculo:Lenguaje Angular, analizando la documentación oficial conjuntamente con videos didácticos.
 
 Monica:
-  * Que hizo:
-  * Qué hago hoy:
-  * Impedimento/obstaculo:
+  * Que hizo: Cracion de clases con Python y Api Rest
+  * Qué hago hoy: Comienzo a ver Angular
+  * Impedimento/obstaculo: La maquina se pone muy lenta con Angular
 
 
 ### Reunion 12/5:
@@ -130,8 +130,8 @@ Matias:
   * Impedimento/obstaculo: Fallas en ruteos de angular.
 
 Monica:
-  * Que hizo:
-  * Qué hago hoy:
+  * Que hizo: Termine la page turnos con Angular y Typescript
+  * Qué hago hoy: Planteo lo que nos falta para cerrar el Sprint 0 y 1
   * Impedimento/obstaculo:
 
 
