@@ -11,12 +11,12 @@ Integrantes:  **Jesica, Monica y Patricia.**
 2. Monica:
   * Que hizo:
   * Qué hago hoy:
-  *Impedimento/obstaculo:
+  * Impedimento/obstaculo:
 
 3. Patricia: 
   * Que hizo: realice los cambios solicitados en la wiki: cambio de daily por reuniones y se agrego los miembros del equipo.
   * Qué hago hoy: pasar el proyecto en a Angular e implementar el modelo: profesionales.
-  *Impedimento/obstaculo: Conflictos en git hub.
+  * Impedimento/obstaculo: Conflictos en git hub.
 
 Conclucion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
 
