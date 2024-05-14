@@ -60,7 +60,7 @@ Integrantes: Matias, Jesica, Monica, Patricia.
 Integrantes: Jesica, Patricia, Monica y Alejo.
 
 1. Jesica:
-    * Que hizo: instalacion de django,creacion de rama develop, modificacion de UML y DER.
+   * Que hizo: instalacion de django,creacion de rama develop, modificacion de UML y DER.
    * Qué hago hoy: creo componente asignado en Angular con su respectivo routing.
    * Impedimento/obstaculo: tenia instalado una version distinta a mis compañeros y tengo que cambiar a 3.8.
 
@@ -69,12 +69,12 @@ Integrantes: Jesica, Patricia, Monica y Alejo.
    * Qué hago hoy: Agrego componentes especialidades en Servicios.
    * Impedimento/obstaculo: Surgen dudas acerca del pdf de Django.
 
-Monica:
+3. Monica:
    * Que hizo: Conecte la base de datos remota
    * Qué hago hoy: Explicar al grupo como se realizo
    * Impedimento/obstaculo:
 
-Alejo:
+4. Alejo:
    * Que hizo:Instalacion de Angular y nodejs
    * Qué hago hoy:Configurar pagina acerca de
    * Impedimento/obstaculo:Dudas sobre como crear los components
@@ -84,27 +84,27 @@ Alejo:
 
 Integrantes: Jesica, Patricia, Alejo, Matias, Monica.
 
-Jesica:
+1. Jesica:
    * Que hizo: creacion de entorno virtual, estudio de django y base de datos.
    * Qué hago hoy: practica de conexion de base de datos remota y creacion de modelos.
    * Impedimento/obstaculo: surgen dudas de como dividir el trabajo con respecto a base de datos.
 
-Patricia:
+2. Patricia:
    * Que hizo: Realize el proyecto sugerido de los profesores y material complementario de la compañera.
    * Qué hago hoy: Se trabaja sobre el modelo profesionales.
    * Impedimento/obstaculo: 
 
-Alejo:
+3. Alejo:
    * Que hizo:Agregar fotos de cada integrante en pagina acerca de
    * Qué hago hoy:Hacer pagina terminos y condiciones
    * Impedimento/obstaculo:
 
-Matias:
+4. Matias:
    * Que hizo:
    * Qué hago hoy:Creación de componentes en Angular y prueba/resolución de errores.
    * Impedimento/obstaculo:Lenguaje Angular, analizando la documentación oficial conjuntamente con videos didácticos.
 
-Monica:
+5. Monica:
    * Que hizo: Cracion de clases con Python y Api Rest
    * Qué hago hoy: Comienzo a ver Angular
    * Impedimento/obstaculo: La maquina se pone muy lenta con Angular
@@ -114,22 +114,22 @@ Monica:
 
 Integrantes: Patricia, Alejo, Matias, Monica.
 
-Patricia:
+1. Patricia:
    * Que hizo: resolucion de temas de Projects.
    * Qué hago hoy: Termino todas las tareas inconclusas. 
    * Impedimento/obstaculo: falta de funcionamiento de un boton en el componente 'especial-medicas'
 
-Alejo:
+2. Alejo:
    * Que hizo:Paginas terminos y condiciones
    * Qué hago hoy:Ruteo de pagina terminos y condiciones
    * Impedimento/obstaculo:Hacer el ruteo
 
-Matias:
+3. Matias:
    * Que hizo: Finalizar tareas encomendadas en cuanto al Backend, y resolución a conflictos de componentes en Angular.
    * Qué hago hoy: Terminar de elevar al remoto mis responsabilidades en cuanto al proyecto.
    * Impedimento/obstaculo: Fallas en ruteos de angular.
 
-Monica:
+4. Monica:
    * Que hizo: Termine la page turnos con Angular y Typescript
    * Qué hago hoy: Planteo lo que nos falta para cerrar el Sprint 0 y 1
    * Impedimento/obstaculo:
