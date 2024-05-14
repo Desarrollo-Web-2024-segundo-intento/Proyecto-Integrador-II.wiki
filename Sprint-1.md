@@ -172,7 +172,10 @@ Al centrarse en los logros, desafíos y próximos pasos, el equipo puede mantene
 
 
 
-## RESTROSPECTIVE
+## RETROSPECTIVE
+[Retrospective](https://ideaboardz.com/for/Restrospective/5279350)
 
 
+Implementar un sistema más formalizado para el seguimiento del progreso individual y del grupo.
+Estas observaciones y acciones propuestas son fundamentales para mejorar la dinámica y eficacia del equipo en futuros sprints, promoviendo una mejor distribución del trabajo y una mayor colaboración entre los miembros del equipo​
 
