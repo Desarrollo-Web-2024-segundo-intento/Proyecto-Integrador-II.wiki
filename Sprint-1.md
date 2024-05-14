@@ -9,8 +9,8 @@
 
 ## REUNIONES DE EQUIPO:
 
-### Reunion 30/4:
-Integrantes:  Jesica, Monica y Patricia.
+### Reunion 30/4: Integrantes:  Jesica, Monica y Patricia.
+
 
 1. Jesica: 
    * Que hizo: unificación y reordenamiento de espacios en la wiki(Sprint 0): la review estaba como una página aparte y se creo la pagina "Novedades del grupo" donde se informa si algun integrantes se suma o deja el grupo.
@@ -137,6 +137,7 @@ Integrantes: Patricia, Alejo, Matias, Monica.
 
 Conclucion:
 El equipo ha realizado progresos significativos durante el Sprint 0 y 1, demostrando una sólida colaboración, compromiso y capacidad para superar obstáculos. Con un enfoque claro en las áreas de mejora identificadas y un plan de acción definido, el equipo está bien posicionado para continuar avanzando y alcanzar los objetivos del proyecto en los próximos sprints.
+
 
 
 ## REVIEW
