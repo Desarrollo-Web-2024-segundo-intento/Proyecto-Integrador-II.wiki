@@ -9,8 +9,9 @@
 
 ## REUNIONES DE EQUIPO:
 
-### Reunion 30/4: Integrantes:  Jesica, Monica y Patricia.
+### Reunion 30/4: Integrantes:  
 
+Jesica, Monica y Patricia.
 
 1. Jesica: 
    * Que hizo: unificación y reordenamiento de espacios en la wiki(Sprint 0): la review estaba como una página aparte y se creo la pagina "Novedades del grupo" donde se informa si algun integrantes se suma o deja el grupo.
