@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de Proyecto-Integrador-II !
+# Bienvenido a la Wiki de Reservas Médicas OnLine !
 
 El **Sistema de Reserva Médica Online** es una plataforma web diseñada para facilitar a los usuarios/pacientes la gestión de sus turnos médicos de manera eficiente y conveniente. Este proyecto se desarrolla en dos etapas, utilizando diferentes tecnologías para mejorar la experiencia del usuario y optimizar la funcionalidad del sistema.
 
