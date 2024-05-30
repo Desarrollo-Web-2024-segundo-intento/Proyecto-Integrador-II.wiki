@@ -18,3 +18,7 @@ Juan Manuel Zalazar [Usuario de Github](https://github.com/juanmzalazar)
 [Mail](juanmzalazar@gmail.com) --> ABADONÓ LA CARRERA    
 Vanessa Veizaga [Usuario de Github](https://github.com/VanessaVeizaga)
 [Mail](vanessaveizaga@gmail.com) --> ABADONÓ LA CARRERA  
+
+# SPRINT 2:
+**Salida de compañeros:**
+Alumno:  
