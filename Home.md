@@ -7,7 +7,6 @@ El **Sistema de Reserva Médica Online** es una plataforma web diseñada para fa
 * Antich Monica: _MonicaAntich_
 
 **Developer Team:**
-* Storello Brenda.
 * Matías Sorrentino: _matiassorrentino_
 * Castillo Luis Alejo: _Alejo11Lucero_
 * Castillo Patricia: _patrycast_
