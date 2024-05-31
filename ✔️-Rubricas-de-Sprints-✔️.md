@@ -1,4 +1,4 @@
-# :chart_with_upwards_trend: Sprint 0  
+# 📈 Sprint 0 📈
 **Fecha de cierre: 28/04/2024 23:59hs**
 
 ## Pasos iniciales
@@ -23,7 +23,7 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 * Aquellas puntos que se encuentren EN PROCESO, NO LOGRADO y NO EVIDENCIA , se suman a la  entrega para el Sprint siguiente.
 
 
-# :chart_with_upwards_trend: Sprint 1
+# 📈 Sprint 1 📈
 **Fecha de cierre:  13/05/2024**
 
 ## Frontend 
@@ -78,7 +78,7 @@ Aquellas puntos que se encuentren EN PROCESO, NO LOGRADO y NO EVIDENCIA, se suma
 Todos los integrantes del equipo deberán colaborar con el proyecto mediante confirmaciones (commits) al código fuente y tareas (issues) asignados.
 
 
-# :chart_with_upwards_trend: Sprint 2
+# 📈 Sprint 2 📈
 **Fecha de cierre:  03/06/2024**
 
 ## Frontend
