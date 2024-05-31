@@ -1,4 +1,4 @@
-## PLANNING
+## 🔰 PLANNING
 **2/05/2024**  
 * Se charló sobre como visualizamos el avance y faltantes del proyecto ya que decidimos iniciar uno desde cero para tener un mejor entendimiento del código.
 * Se modificó el kanban de projects, teniendo claras y detalladas las historias de usuarios.
@@ -7,11 +7,11 @@
 * Se establecieron los puntajes de las historias de acuerdo al esfuerzo/complejidad/tiempo que conlleva cada una, todos los integrantes del equipo indicaron cuál era su punto de vista en cuanto al puntaje y de acuerdo a eso se realizó un promedio para definir los story points.
 * Se acordó con el equipo que cada una tomará la tarea que desee, pero resaltando siempre la responsabilidad que cada uno tiene para poder llevar a cabo el sprint en tiempo y forma. En caso de no avanzar se definirá por medio de las reuniones si se delega la tarea o se decide colaborar con otro compañero.
 
-## REUNIONES DE EQUIPO:
+## 💻 REUNIONES DE EQUIPO:
 
-### Reunion 30/4: Integrantes:  
+### 📅 Reunion 30/4:  
 
-Jesica, Monica y Patricia.
+Integrantes: Jesica, Monica y Patricia.
 
 1. Jesica: 
    * Que hizo: unificación y reordenamiento de espacios en la wiki(Sprint 0): la review estaba como una página aparte y se creo la pagina "Novedades del grupo" donde se informa si algun integrantes se suma o deja el grupo.
@@ -28,10 +28,10 @@ Jesica, Monica y Patricia.
    * Qué hago hoy: pasar el proyecto en a Angular e implementar el modelo: profesionales.
    * Impedimento/obstaculo: Conflictos en git hub.
 
-Conclucion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
+Conclusion: Se distribuyeron las tareas a realizar a cada miembro del equipo.
 
 
-### Reunion 2/5:
+### 📅 Reunion 2/5:
 
 Integrantes: Matias, Jesica, Monica, Patricia.
 
@@ -56,7 +56,7 @@ Integrantes: Matias, Jesica, Monica, Patricia.
    * Impedimento/obstaculo:
 
 
-### Reunion 5/5:
+### 📅 Reunion 5/5:
 
 Integrantes: Jesica, Patricia, Monica y Alejo.
 
@@ -81,7 +81,7 @@ Integrantes: Jesica, Patricia, Monica y Alejo.
    * Impedimento/obstaculo:Dudas sobre como crear los components
 
 
-### Reunion 8/5:
+### 📅 Reunion 8/5:
 
 Integrantes: Jesica, Patricia, Alejo, Matias, Monica.
 
@@ -111,7 +111,7 @@ Integrantes: Jesica, Patricia, Alejo, Matias, Monica.
    * Impedimento/obstaculo: La maquina se pone muy lenta con Angular
 
 
-### Reunion 12/5:
+### 📅 Reunion 12/5:
 
 Integrantes: Patricia, Alejo, Matias, Monica.
 
@@ -136,18 +136,18 @@ Integrantes: Patricia, Alejo, Matias, Monica.
    * Impedimento/obstaculo:
 
 
-Conclucion:
+**Conclusion:**
 El equipo ha realizado progresos significativos durante el Sprint 0 y 1, demostrando una sólida colaboración, compromiso y capacidad para superar obstáculos. Con un enfoque claro en las áreas de mejora identificadas y un plan de acción definido, el equipo está bien posicionado para continuar avanzando y alcanzar los objetivos del proyecto en los próximos sprints.
 
 
 
-## REVIEW
+## 🌟 REVIEW
 
-Fecha: 13/5
+**Fecha: 13/5**
 
 Participantes: Jesica, Monica, Patricia, Matias, Alejo
 
-Presentación del Progreso Individual:
+**Presentación del Progreso Individual:**
 Cada miembro del equipo presento brevemente su trabajo realizado durante el Sprint, basándose en las actualizaciones proporcionadas en las reuniones de equipo.
 Se realiza una demostración de las funcionalidades desarrolladas durante el Sprint incluyendo:
 * La unificación y reordenamiento de espacios en la wiki (Jesica).
@@ -161,18 +161,18 @@ Se realiza una demostración de las funcionalidades desarrolladas durante el Spr
 * Se fomenta la discusión sobre los logros, desafíos y áreas de mejora identificadas durante el Sprint.
 
 
-Próximos Pasos:
+**Próximos Pasos:**
 
 Se permitio al equipo compartir su progreso y recibir feedback constructivo. Se identificaron áreas de mejora, como la coordinación en el desarrollo de componentes y la resolución de conflictos en Git.
 Se identifican los próximos pasos y las acciones a tomar para abordar áreas de mejora o pendientes.
 Se establecen las expectativas para los Sprints futuros.
 
-Conclusiones:
+**Conclusiones:**
 Al centrarse en los logros, desafíos y próximos pasos, el equipo puede mantenerse enfocado en alcanzar los objetivos del proyecto en los próximos sprints. El equipo está motivado y comprometido a alcanzar los objetivos del proyecto.
 
 
 
-## RETROSPECTIVE
+## 💡 RETROSPECTIVE
 [Retrospective](https://ideaboardz.com/for/Restrospective/5279350)
 
 
