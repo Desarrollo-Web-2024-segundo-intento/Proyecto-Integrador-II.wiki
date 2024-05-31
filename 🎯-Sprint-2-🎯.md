@@ -1,4 +1,4 @@
-## PLANNING
+## 🔰 PLANNING
 **19/05/2024**  
 * Se charló sobre como visualizamos el avance del proyecto.
 * Se charló sobre la devolución del Sprint 1 y los faltantes y correcciones por hacer para el Sprint 2.
@@ -9,11 +9,11 @@
 * Fueron divididas las historias de Usuario junto a sus Tasks.
 * Se decidió que muchas de las historias de usuarios, que teniamos planeadas hacer al principio del proyecto, fueran cerradas sin realización ya que se dieron muchas bajas de compañeros en el equipo, por lo tanto, no llegamos a realizar "extras" en el proyecto. Se decidió solo realizar los items pedidos en la rúbrica.
 
-## REUNIONES DE EQUIPO:
+## 💻 REUNIONES DE EQUIPO:
 
-### Reunion 28/05: Integrantes:  
+### 📅 Reunion 28/05: 
 
-Jesica, Mónica, Patricia, Alejo y Matías
+Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
 1. Jesica: 
    * Que hizo: 
@@ -46,7 +46,7 @@ Conclusión:
 
 
 
-## REVIEW
+## 🌟 REVIEW
 
 Fecha: 
 
@@ -57,7 +57,7 @@ Participantes:
 
 
 
-## RETROSPECTIVE
+## 💡 RETROSPECTIVE
 [Retrospective](https://ideaboardz.com/)
 
 
