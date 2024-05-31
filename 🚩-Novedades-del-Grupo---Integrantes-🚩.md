@@ -1,4 +1,4 @@
-# SPRINT 0:
+# 🎯 SPRINT 0:
 **Ingreso de compañero:**  
 Alumno: Matias Sorrentino
 [Usuario de Github](https://github.com/matiassorrentino)
@@ -10,7 +10,7 @@ Guadalupe Padin Rojas [Usuario de Github](https://github.com/gprnomade)
 [Mail](guadapadinrojas@gmail.com) --> ABADONÓ LA CARRERA  
 
 
-# SPRINT 1:
+# 🎯 SPRINT 1:
 
 **Salida de compañeros:**  
 Alumnos:  
@@ -19,7 +19,7 @@ Juan Manuel Zalazar [Usuario de Github](https://github.com/juanmzalazar)
 Vanessa Veizaga [Usuario de Github](https://github.com/VanessaVeizaga)
 [Mail](vanessaveizaga@gmail.com) --> ABADONÓ LA CARRERA  
 
-# SPRINT 2:
+# 🎯 SPRINT 2:
 **Salida de compañeros:**  
 Alumno:  
 Brenda Storello [Usuario de Github](https://github.com/brendastorello) --> ABANDONÓ LA CARRERA
