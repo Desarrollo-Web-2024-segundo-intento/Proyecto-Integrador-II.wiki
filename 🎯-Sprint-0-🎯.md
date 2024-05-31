@@ -1,13 +1,13 @@
 
 ## ORGANIZACIÓN DEL GRUPO 
-### FECHA 15/04/2024 A 26/04/2024
+**FECHA 15/04/2024 A 26/04/2024**
 
 * Formamos un nuevo grupo con 8 integrantes.  
 * Decidimos hacer un nuevo proyecto desde cero: Sistema de turnos médicos.
 * Se creo un nuevo repositorio.
 * Dividimos tareas para realizar todo el codigo base.
 
-## REUNIONES:
+## 💻 REUNIONES:
 ### REUNION de Equipo del 19/4:
 _*Link al documento: _
 _[IEEE830](https://docs.google.com/document/d/1LliX3wn_SSBGJOD6Fd-ufYtak7lrIL7Y/edit?usp=sharing&ouid=101217580639548790844&rtpof=true&sd=true)_
@@ -29,7 +29,7 @@ _*Se completaron Historia de Usuario._
 _*Se distribuyeron ultimas tareas antes del cierre del sprint_
 
 
-## SPRINT RETROSPECTIVE:
+## 💡 SPRINT RETROSPECTIVE:
 
 *Somos un grupo de recursantes la cual creamos un proyecto nuevo con bajas de compañeros antes de la entrega del sprint 0.
 
@@ -52,7 +52,7 @@ _*Se distribuyeron ultimas tareas antes del cierre del sprint_
 *Nos comprometimos a trabajar en equipo para superar los desafíos futuros y seguir entregando un producto de alta calidad.
 
 
-## SPRINT REVIEW
+## 🌟SPRINT REVIEW
 **Introducción**
 
 Durante este sprint, nuestro equipo se centró en avanzar en la implementación de funcionalidades clave y abordar los problemas identificados. El objetivo principal era mejorar la experiencia del usuario y avanzar hacia los objetivos establecidos para el proyecto de manera eficiente y efectiva. 
