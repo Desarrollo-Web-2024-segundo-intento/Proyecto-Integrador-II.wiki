@@ -27,7 +27,7 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 **Fecha de cierre:  13/05/2024**
 
 ## 📗 Frontend 
-### IMPLEMENTACIÓN FRONTEND
+**IMPLEMENTACIÓN FRONTEND**
 * Crear una aplicación SPA en base al frontend estático o maqueta completado en el módulo FullStack. 
 * La tienda deberá implementar mediante componentes lo referente a:
 * Landing page (página de aterrizaje)
@@ -41,7 +41,7 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 * (opcional) Proveer a los componentes datos  mediante servicios. 
 
 ## 📘 Backend: 
-### IMPLEMENTACIÓN BACKEND
+**IMPLEMENTACIÓN BACKEND**
 * Revisar la base de datos previa o el modelo de datos nuevo a utilizar incorporando nuevas tablas si son necesarias para el funcionamiento del módulo e-commerce.
 * Adjuntar el modelo conceptual y lógico de la base de datos correspondiente en el repositorio.
 * Crear los modelos a partir de código, usando la herramienta de Django para ello.
@@ -82,14 +82,14 @@ Todos los integrantes del equipo deberán colaborar con el proyecto mediante con
 **Fecha de cierre:  03/06/2024**
 
 ## 📗 Frontend
-### IMPLEMENTACIÓN FRONTEND
+**IMPLEMENTACIÓN FRONTEND**
 * Formularios reactivos. Tablero de control (Gestión) o Dashboard con la implementación del carrito.
 * Conexión con backend para recuperar los datos de los productos/servicios y detalles de producto/servicios.
 * Conexión con el backend para el registro e inicio de sesión. Agregar rutas protegidas a la navegación en base al usuario autenticado/autorizado.
 * Implementación de autenticación basada en JWT.  Token validación con JWT (opcional)
 
 ## 📘 Backend:
-### IMPLEMENTACIÓN BACKEND
+**IMPLEMENTACIÓN BACKEND**
 **Creación de una Apis Rest:**
 * Manipular los productos (alta, baja, modificación, lectura, listar).
 * El permitir el funcionamiento del carrito de compras.
