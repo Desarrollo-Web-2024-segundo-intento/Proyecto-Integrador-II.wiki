@@ -10,7 +10,7 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 5. Crear un proyecto estilo Kanban en GitHub. 
 6. Definir la estructura de páginas en la Wiki del repositorio en GitHub a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento [IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing) del proyecto. 
 
-## Rúbricas de valoración Sprint 0
+## ✔️ Rúbricas de valoración Sprint 0
 * Logra conectarse al repositorio GitHub (colaboradores).
 * Logra agregar Issues como Historia de Usuarios.
 * Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
@@ -26,7 +26,7 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 # 📈 Sprint 1 📈
 **Fecha de cierre:  13/05/2024**
 
-## Frontend 
+## 📗 Frontend 
 ### IMPLEMENTACIÓN FRONTEND
 * Crear una aplicación SPA en base al frontend estático o maqueta completado en el módulo FullStack. 
 * La tienda deberá implementar mediante componentes lo referente a:
@@ -40,14 +40,14 @@ Una vez conformados los grupos y definido el repositorio en GitHub, deberán:
 * (opcional) Proveer a los templates o vistas datos mediante el enlace de datos (data binding)
 * (opcional) Proveer a los componentes datos  mediante servicios. 
 
-## Backend: 
+## 📘 Backend: 
 ### IMPLEMENTACIÓN BACKEND
 * Revisar la base de datos previa o el modelo de datos nuevo a utilizar incorporando nuevas tablas si son necesarias para el funcionamiento del módulo e-commerce.
 * Adjuntar el modelo conceptual y lógico de la base de datos correspondiente en el repositorio.
 * Crear los modelos a partir de código, usando la herramienta de Django para ello.
 * Crear un superusuario para poder realizar un CRUD utilizando la herramienta Admin de Django.
 
-## Rúbricas de valoración Sprint 1
+## ✔️ Rúbricas de valoración Sprint 1
 ### En relación al Frontend:
 * Logra crear una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack.
 * Logra crear componentes para las distintas vistas de la aplicación.  
@@ -81,14 +81,14 @@ Todos los integrantes del equipo deberán colaborar con el proyecto mediante con
 # 📈 Sprint 2 📈
 **Fecha de cierre:  03/06/2024**
 
-## Frontend
+## 📗 Frontend
 ### IMPLEMENTACIÓN FRONTEND
 * Formularios reactivos. Tablero de control (Gestión) o Dashboard con la implementación del carrito.
 * Conexión con backend para recuperar los datos de los productos/servicios y detalles de producto/servicios.
 * Conexión con el backend para el registro e inicio de sesión. Agregar rutas protegidas a la navegación en base al usuario autenticado/autorizado.
 * Implementación de autenticación basada en JWT.  Token validación con JWT (opcional)
 
-## Backend:
+## 📘 Backend:
 ### IMPLEMENTACIÓN BACKEND
 **Creación de una Apis Rest:**
 * Manipular los productos (alta, baja, modificación, lectura, listar).
@@ -96,7 +96,7 @@ Todos los integrantes del equipo deberán colaborar con el proyecto mediante con
 * Guardar el historial del carrito de compras (adecuar la DB para tal fin).
 * Lograr la autenticación de usuarios (login y registro) usando Autenticación basada en JWT.
 
-## Rúbricas de valoración Sprint 2
+## ✔️ Rúbricas de valoración Sprint 2
 ### En relación al Frontend:
 * Logra la implementación completa del login y registro de usuario cliente.
 * Logra implementar las rutas protegidas en base a la autenticación del usuario cliente.
