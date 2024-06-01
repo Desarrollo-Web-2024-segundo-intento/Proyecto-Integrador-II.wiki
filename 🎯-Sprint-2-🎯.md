@@ -11,7 +11,41 @@
 
 ## 💻 REUNIONES DE EQUIPO:
 
-### 📅 Reunion 28/05: 
+### 📅 Reunión 23/05  
+
+Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
+
+1. Jesica: 
+   * Que hizo: 
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+
+2. Monica:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo:
+
+3. Patricia: 
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+
+4. Alejo:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo:  
+
+5. Matias:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+
+Conclusión: 
+
+
+
+
+### 📅 Reunion 28/05 
 
 Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
