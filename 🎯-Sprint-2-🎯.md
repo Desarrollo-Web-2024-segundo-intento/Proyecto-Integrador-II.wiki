@@ -52,7 +52,7 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 1. Jesica: 
    * Que hizo: Componente y servicio de Registro (aparecía en otras secciones confusas)
    * Que hago hoy: Investigar como hacer conexión del Formulario Registro con la base de datos.
-   * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser.
+   * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser y como implementarlo con registro.
 
 2. Monica:
    * Que hizo:
