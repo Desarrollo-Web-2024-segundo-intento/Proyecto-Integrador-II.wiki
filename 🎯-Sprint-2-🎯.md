@@ -122,7 +122,9 @@ Participantes:
 
 
 
-## 💡 RETROSPECTIVE
+## 💡 RETROSPECTIVE  
+
+A continuación dejamos el link de nuestro ideaboard donde se analizó que salió bien, que podemos mejorar y el plan de acción para poder continuar con nuestro proyecto:
 [Retrospective](https://ideaboardz.com/for/Retrospective%20Sprint%202/5296122#)
 
 
