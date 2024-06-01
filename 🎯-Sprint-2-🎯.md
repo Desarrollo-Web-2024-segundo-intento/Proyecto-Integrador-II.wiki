@@ -123,7 +123,7 @@ Participantes:
 
 
 ## 💡 RETROSPECTIVE
-[Retrospective](https://ideaboardz.com/)
+[Retrospective](https://ideaboardz.com/for/Retrospective%20Sprint%202/5296122#)
 
 
 
