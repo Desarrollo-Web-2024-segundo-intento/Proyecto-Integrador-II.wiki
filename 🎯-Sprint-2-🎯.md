@@ -16,9 +16,9 @@
 Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
 1. Jesica: 
-   * Que hizo: 
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo: Formulario Reactivo de Registro.
+   * Qué hago hoy: Formulario Reactivo de Contacto
+   * Impedimento/obstaculo: -
 
 2. Monica:
    * Que hizo:
@@ -50,9 +50,9 @@ Conclusión:
 Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
 1. Jesica: 
-   * Que hizo: 
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo: Componente y servicio de Registro (aparecía en otras secciones confusas)
+   * Que hago hoy: Investigar como hacer conexión del Formulario Registro con la base de datos.
+   * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser.
 
 2. Monica:
    * Que hizo:
@@ -76,6 +76,37 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
 Conclusión: 
 
+
+### 📅 Reunion 2/06
+
+Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
+
+1. Jesica: 
+   * Que hizo:
+   * Qué hago hoy:
+   * Impedimento/obstaculo: -
+
+2. Monica:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo:
+
+3. Patricia: 
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+
+4. Alejo:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo:  
+
+5. Matias:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+
+Conclusión: 
 
 
 
