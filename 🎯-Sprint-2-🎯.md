@@ -26,9 +26,9 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
    * Impedimento/obstaculo: No logro traer las imagenes
 
 3. Patricia: 
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo:Comienzo del Dashboard
+   * Qué hago hoy: continuacion del Dashboard con sus distintos componentes.
+   * Impedimento/obstaculo:
 
 4. Alejo:
    * Que hizo:
@@ -52,8 +52,8 @@ Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
    * Impedimento/obstaculo: Sigo sin poder traer las imágenes
 
 2. Patricia: 
-   * Que hizo:
-   * Qué hago hoy: 
+   * Que hizo: comienzo del carrito.
+   * Qué hago hoy: Ubicacion de los botones: iniciar sesion, Registrarse y carrito
    * Impedimento/obstaculo: 
 
 3. Alejo:
@@ -87,8 +87,8 @@ Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
    * Impedimento/obstaculo: 
  
 3. Patricia: 
-   * Que hizo:
-   * Qué hago hoy: 
+   * Que hizo: comunicacion del carrito.
+   * Qué hago hoy: comunicacion entre componentes: declaracion de interfaces y services.
    * Impedimento/obstaculo: 
 
 4. Matias:
