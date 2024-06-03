@@ -108,9 +108,12 @@ Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
 
 Fecha: 03/06
 
-Participantes: Mónica, Matías, Patricia, Alejo y Jesica
+Participantes: Mónica, Matías, Patricia, Alejo y Jesica  
 
-
+En la reunión se hizo una demostración de las funcionalidades realizadas durante el Sprint 2.
+• Probamos la Conexión con el backend para recuperar los datos de los servicios médicos, lograr el registro e inicio de sesión.
+• Se realizaron comentarios y sugerencias por parte del equipo sobre las funcionalidades desarrolladas: logradas, en proceso, a mejorar y no finalizadas.
+• Se definen los pasos a seguir para cumplir con los objetivos solicitados tanto para el backend como para el frontend para seguir con el avance de dicho proyecto en el proximo Sprint.
 
 
 
