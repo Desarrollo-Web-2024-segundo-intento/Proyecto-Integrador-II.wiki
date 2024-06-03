@@ -36,9 +36,9 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
    * Impedimento/obstaculo:  
 
 5. Matias:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo:Modificación de componentes de página "turnos".
+   * Qué hago hoy:Elaborar botón que al aceptar turno me dirija a una pasarela de pagos. Asimismo, comenzar con la implementación de la pasarela de pagos "Mercado Pago". 
+   * Impedimento/obstaculo: Problemas con las peticiones HTTP, y errores al implementar la pasarela por falta de documentación de la API Mercado Pago.
 
 
 ### 📅 Reunion 28/05 
@@ -67,9 +67,9 @@ Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
    * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser y como implementarlo con registro y con la base de datos.
 
 5. Matias:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo: Boton "Grabar turno".
+   * Qué hago hoy: Continuar con la implementación de la pasarela de pagos "Mercado Pago".
+   * Impedimento/obstaculo: Falta de documentación de la API, para la conexión tanto con el front como con el backend.
 
 
 ### 📅 Reunion 2/06
@@ -92,9 +92,10 @@ Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
    * Impedimento/obstaculo: 
 
 4. Matias:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo: Implementar pasarela de Pago "STRIPE".
+   * Qué hago hoy: Finalizar con el proceso de aprobación del servicio y posterior "pago" de prueba, con la modalidad "TEST" de dicha pasarela. 
+   * Impedimento/obstaculo: Perder mucho tiempo con la API Mercado Pago, la cual no brinda información detallada de como llevar a cabo la implementación de la pasarela.
+ 
 
 5. Jesica: 
    * Que hizo: completar documentacion faltantes de Base de Datos y Wiki, arreglar conflictos en los pull de una rama a otra.
