@@ -21,9 +21,9 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
    * Impedimento/obstaculo: complicación con las expresiones regulares para validar correctamente los inputs.
 
 2. Monica:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo:
+   * Que hizo:Comence a trabajar page especialidades desde el back
+   * Qué hago hoy: Creo lo necesario en servicios.component.ts
+   * Impedimento/obstaculo: No logro traer las imagenes
 
 3. Patricia: 
    * Que hizo:
@@ -47,9 +47,9 @@ Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
 
 
 1. Monica:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo:
+   * Que hizo: Sigo con la page especialidades
+   * Qué hago hoy: Logro traer de la base de datos la page pero sin imágenes
+   * Impedimento/obstaculo: Sigo sin poder traer las imágenes
 
 2. Patricia: 
    * Que hizo:
@@ -77,9 +77,9 @@ Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
 Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
 
 1. Monica:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo:
+   * Que hizo: Logre traer las especialidades desde la base de datos
+   * Qué hago hoy: Colaboro con mis compañeros
+   * Impedimento/obstaculo: Las imagenes no las logro ubicar en la base de datos
 
 2. Alejo:
    * Que hizo:
