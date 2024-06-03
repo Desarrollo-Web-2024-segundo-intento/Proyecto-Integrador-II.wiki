@@ -17,8 +17,8 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
 
 1. Jesica: 
    * Que hizo: Formulario Reactivo de Registro.
-   * Qué hago hoy: Formulario Reactivo de Contacto
-   * Impedimento/obstaculo: -
+   * Qué hago hoy: Formulario Reactivo de Contacto.
+   * Impedimento/obstaculo: complicación con las expresiones regulares para validar correctamente los inputs.
 
 2. Monica:
    * Que hizo:
@@ -39,83 +39,75 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo: 
-
-Conclusión: 
-
-
 
 
 ### 📅 Reunion 28/05 
 
-Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
+Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
 
-1. Jesica: 
-   * Que hizo: Componente y servicio de Registro (aparecía en otras secciones confusas)
-   * Que hago hoy: Investigar como hacer conexión del Formulario Registro con la base de datos.
-   * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser y como implementarlo con registro.
 
-2. Monica:
+1. Monica:
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo:
 
-3. Patricia: 
+2. Patricia: 
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo: 
 
-4. Alejo:
+3. Alejo:
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo:  
+
+4. Jesica: 
+   * Que hizo: Componente y servicio de Registro. Eliminar formulario registro de otras secciones confusas.
+   * Que hago hoy: Investigar como hacer conexión del Formulario Registro con la base de datos.
+   * Impedimento/obstaculo: No entiendo la funcionalidad de Knox con el reuser y como implementarlo con registro y con la base de datos.
 
 5. Matias:
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo: 
-
-Conclusión: 
 
 
 ### 📅 Reunion 2/06
 
-Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
+Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
 
-1. Jesica: 
-   * Que hizo:
-   * Qué hago hoy:
-   * Impedimento/obstaculo: -
-
-2. Monica:
+1. Monica:
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo:
 
+2. Alejo:
+   * Que hizo:
+   * Qué hago hoy: 
+   * Impedimento/obstaculo: 
+ 
 3. Patricia: 
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo: 
 
-4. Alejo:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo:  
-
-5. Matias:
+4. Matias:
    * Que hizo:
    * Qué hago hoy: 
    * Impedimento/obstaculo: 
 
-Conclusión: 
-
+5. Jesica: 
+   * Que hizo: completar documentacion faltantes de Base de Datos y Wiki, arreglar conflictos en los pull de una rama a otra.
+   * Qué hago hoy: Escribir review y resolver conflictos.
+   * Impedimento/obstaculo: -
 
 
 
 ## 🌟 REVIEW
 
-Fecha: 
+Fecha: 03/06
 
-Participantes: 
+Participantes: Mónica, Matías, Patricia, Alejo y Jesica
 
 
 
