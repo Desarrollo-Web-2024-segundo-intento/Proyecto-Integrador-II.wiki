@@ -31,8 +31,8 @@ Integrantes: Jesica, Mónica, Patricia, Alejo y Matías
    * Impedimento/obstaculo:
 
 4. Alejo:
-   * Que hizo:
-   * Qué hago hoy: 
+   * Que hizo:Comienso de inicio de sesion
+   * Qué hago hoy: Proseguir con el inicio de sesion
    * Impedimento/obstaculo:  
 
 5. Matias:
@@ -57,8 +57,8 @@ Integrantes: Mónica, Patricia, Alejo, Jesica y Matías
    * Impedimento/obstaculo: 
 
 3. Alejo:
-   * Que hizo:
-   * Qué hago hoy: 
+   * Que hizo:Inicio de sesion reactivo
+   * Qué hago hoy: Se continua con los validatos
    * Impedimento/obstaculo:  
 
 4. Jesica: 
@@ -82,9 +82,9 @@ Integrantes: Mónica, Alejo, Patricia, Matías y Jesica
    * Impedimento/obstaculo: Las imagenes no las logro ubicar en la base de datos
 
 2. Alejo:
-   * Que hizo:
-   * Qué hago hoy: 
-   * Impedimento/obstaculo: 
+   * Que hizo: Retoque en el inicio de sesion
+   * Qué hago hoy: Cuando se inicia sesion que se dirija a la pagina de inicio
+   * Impedimento/obstaculo: Conectar el backend con el frontend 
  
 3. Patricia: 
    * Que hizo: comunicacion del carrito.
